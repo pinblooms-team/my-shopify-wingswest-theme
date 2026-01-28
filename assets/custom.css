@@ -1,0 +1,135 @@
+.container--narrow {
+  max-width: 100%;
+}
+
+.footer {
+  background-image: url(https://wingswest.com/static/frontend/Sm/autostore/en_US/images/bg-footer.jpg)
+}
+  
+@media screen and (min-width: 1000px) {
+  .nav-bar {
+    background-color: #F34529;
+}
+
+
+.footer__collapsible-content div p{
+  color:#bbb !important;
+}
+
+
+.faq__group-title {
+  margin: 25px 0;
+  font-size: 18px;
+  text-transform: uppercase;
+  line-height: 1.5;
+  padding-bottom: 0.25em;
+  border-bottom: 1px solid #ddd;
+  width: 100%;
+  color: #198dd3;
+  font-weight: bold;
+}
+
+
+
+
+/* ==== header color of  submenu */
+.nav-dropdown li{
+  color:black;
+}
+
+.nav-dropdown li:hover{
+  background-color:#ff2d37;
+}
+
+
+.search-bar__input{
+  border: 2px solid #E5E5E5;
+}
+
+.search-bar__submit {
+  background-color: #ff2d37;
+}
+
+
+.nav-bar__link{
+  color:#fff;
+  
+}
+.nav-bar__link:hover{
+  color: #fff;
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+/* ===== Mega menu ===== */
+
+.mega-menu__inner {
+  /* padding: 2px 0 0; */
+  column-count:4;
+  padding-top: 20px;
+}
+
+
+.mega-menu__title:hover{
+  background:#ff2d37;
+  color: #fff;
+}
+
+
+.mega-menu__column {
+  flex: 0 auto;
+  display: block;
+}
+.autofit-ai-header {
+    display: none;
+}
+button.autofit-ai-btn.autofit-ai-btn-secondary.autofit-ai-clear {
+    display: none;
+}
+
+/*//////////////////// updated css //////////////////////////////*/
+.nav-bar__linklist {
+    display: flex;
+    gap: 20px;
+    position: relative;
+}
+ul.nav-bar__linklist .nav-bar__item .link {
+    padding:12px 20px;
+    font-weight: 500;
+}
+ul.nav-bar__linklist .nav-bar__item--static .link {
+    background: #000;
+    font-weight: 600;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-inline: 15px;
+    min-width: 210px;
+}
+
+.mega-menu__inner .mega-menu__column {
+    margin: auto;
+    padding-inline: 0px;
+}
+.mega-menu__inner .mega-menu__column .mega-menu-items {
+    display: flex;
+    padding: 8px 20px;
+    align-items: center;
+    gap: 10px;
+    margin: 0px;
+    transition: all 0.5s;
+    width: 100%;
+}
+.mega-menu .container {
+    padding: 0;
+}
+.mega-menu {
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+.mega-menu__inner .mega-menu__column .mega-menu__image-wrapper {
+    margin: 0px;
+    width:30px;
+}
+ul.nav-bar__linklist .nav-bar__item--static .link .icon--nav-triangle {
+    left: 6%;
+}
